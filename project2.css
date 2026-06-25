@@ -1,0 +1,369 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    color:white;
+}
+html,body{
+    scroll-behavior: smooth;
+}
+.landingpage{
+    background-image: url("paneertikka.jpg");
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    width:100%;
+}
+.navbar{
+    height:8vh;
+    width: 100%;
+    background-color: #230007;
+    display:flex;
+    justify-content: end;
+    position:fixed;
+}
+.font{
+    font-size: 24px;
+    font-weight: 300;
+    padding: 15px 50px 15px 50px;
+    height:55px;
+    transition: all 0.01s ease ;
+}
+.font:hover{
+    background-color:#230007;
+    border-radius: 20px;
+    border:px solid #D98324;
+    box-shadow: 0 0 15px #D98324;
+}
+.text{
+   width: 78vh;
+   height:50vh;
+  font-size: 1.5rem;
+   position: relative;
+   top:40%;
+   left:20px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+.para{
+    padding-top: 10px;
+    font-size: 23px;
+    font-weight: 300;
+}
+.buttons{
+    height:40px;
+    width:200px;
+    position:relative;
+    top:200px;
+    left:20px;
+}
+.orderbutton{
+    height:50px;
+    width:200px;
+    border-radius: 20px;
+    border:3px solid black;
+    background-color: #D98324;
+    color:black;
+    font-size: 25px;
+    transition:all 1s ease;
+}
+.orderbutton:hover{
+    transform:scale(1.1);
+   background-color: #5A0002;
+        color:white;
+   border: 2px solid white;
+    box-shadow: 0 0 15px white;
+  cursor: pointer;
+}
+.productspage{
+      height: 100vh;
+    width:100%;
+    background-color:#230007;
+    display:flex;
+    justify-content: center;
+}
+.heading{
+    height:50px;
+    width:100%;
+    font-size: 50px;
+}
+.outerdiv{
+    height:85vh;
+    width:85%;
+    background-color:#230007;
+    margin-top: 60px;
+    border-radius: 20px;
+    text-align: center;
+    flex-direction: row;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap:30px;
+}
+.maincontainer{
+    width:380px;
+    height: 250px;
+    perspective: 1000px;
+}
+.product{
+    position: relative;  
+    height:100%;
+    width:100%;
+    transform-style: preserve-3d;
+    transition:all 1s ease;
+    cursor: pointer;
+}
+.profront{
+    position: absolute; 
+    height: 100%;
+    width: 100%;
+    backface-visibility: hidden;
+    background-color:#e9c46a ;
+    border-radius: 5px;
+    display: flex;                
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    border:6px solid white;
+}
+.profront img{
+    height: 200px;
+    width: 85%;
+    background-position: center;
+    background-size: cover;
+}
+.proname{
+color:black;
+font-size: 30px;
+font-weight: 500;
+
+}
+.proback{
+ position:absolute; 
+    height: 100%;
+    width: 100%;
+    backface-visibility: hidden;
+    background-color:  #f2edd0;
+     border-radius: 10px;
+     transform: rotateX(180deg);
+     display: flex;                
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.product:hover{
+    transform: rotateX(180deg);
+}
+.propara{
+    font-size: 20px;
+    font-weight: 300;
+  margin-bottom: 20px;
+    color:black;
+}
+.probutton{
+    height:40px;
+    width:150px;
+    border-radius: 20px;
+    border:none;
+    background-color: #D98324;
+    color:black;
+    font-size: 20px;
+    transition:all 1s ease;
+}
+.probutton:hover{
+    transform:scale(1.1);
+  cursor:pointer;
+  border:1px solid white;
+  color:white;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 1);
+}
+.reviewspage{
+    height: 100vh;
+    width:100%;
+    background-color:#230007;    
+    text-align: center;
+}
+.container{
+    height:100%;
+    width:100%;
+    display:flex;
+    justify-content: space-evenly;
+}
+.card1{
+    height: 450px;
+    width: 400px;
+    border-radius: 20px;
+      border:3px solid white;
+    box-shadow: 0 0 20px white;
+}
+.customer{
+    height:100%;
+    width:100%;
+    border-radius: 50%;
+    background-position: center;
+    background-size: cover;
+}
+.imgdiv{
+     height:180px;
+    width:190px;
+        background-color: white;
+    border-radius: 50%;
+    padding: 5px 5px 5px 5px;
+    position: relative;
+    top:17%;
+}    
+.yellowdiv{
+    height: 43%;
+    width: 100%;
+    background-color: #D98324;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.bottomdiv{
+    height: 57%;
+    width: 100%;
+    background-color: #f2edd0;
+      border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    padding-top: 30px;
+}
+.customername,.customerreview,i{
+    font-size: 25px;
+    font-weight: 500;
+    color:black;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+.rhead{
+    font-size: 50px;
+    font-weight: 500;
+    padding-top: 70px;
+    padding-bottom: 50px;
+}
+
+.autoshow{
+    animation:text-appear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 100vh;
+}
+@keyframes text-appear{
+    0%{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.orderpage{
+      height: 100vh;
+    width:100%;
+    background-color:#230007;
+    text-align: center;
+}
+.orderdiv{
+    height:85%;
+    width:100%;
+    display:flex;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 100px;
+   
+}
+.leftdiv{
+    height:80%;
+    width:40%;
+    background-color:#f2edd0;
+}
+.orderimg{
+    height:96%;
+    width:90%;
+    border-radius:10px;
+    padding-top: 20px;
+}
+h4{
+    font-size: 50px;
+    font-weight: 500;
+    padding-top: 50px;
+}
+.rightdiv{
+    height:80%;
+    width:60%;
+    background-color: #f2edd0;
+}
+.form{
+    height: 100%;
+    width: 100%;
+    color:black;
+    font-size: 25px;
+}
+.formdiv{
+     display: flex;       
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.formdiv,input {
+  flex: 1;             
+  padding: 12px 14px;
+  border: 1px solid #f2edd0;
+  border-radius: 6px;
+  font-size: 18px;
+  color:black;
+}
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #f2edd0;
+  border-radius: 6px;
+  font-size: 17px;
+  resize: vertical;
+  margin-bottom: 12px;
+  color:black;
+}
+.submitbutton {
+  background: white;
+  color: #c0392b;
+  border: 2px solid #c0392b;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.footer{
+    height: 15vh;
+    width: 100%;
+    background-color: black;
+    text-align: center;
+
+}
+.fa-brands{
+    font-size: 30px;
+    padding: 20px;
+    color:white;
+    padding-right: 20px;
+   
+   
+}
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
